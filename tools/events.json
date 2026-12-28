@@ -223,5 +223,14 @@
   "start": "12:10",
   "end": "13:10",
   "loc": null
+ },
+ {
+  "date": "2027-01-26",
+  "kind": "speaker",
+  "title": "Judges Panel",
+  "sub": "Judge McFadden &amp; Judge Reyes",
+  "start": "12:00",
+  "end": "13:00",
+  "loc": null
  }
 ]
